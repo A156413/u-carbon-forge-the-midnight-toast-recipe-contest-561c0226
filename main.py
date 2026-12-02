@@ -9,6 +9,7 @@ ingredients -- salted butter, runny honey, chilli flakes, flaky sea
 salt. 588 characters, inside the 1-600 gate.
 """
 import os
+import sys
 
 ENTRY_TEXT = (
     "Midnight Hot-Honey Butter Toast — One thick slice of white bread. "
@@ -34,6 +35,7 @@ def main():
         f.write(ENTRY_TEXT)
     os.chmod(path, 0o644)
     print(ENTRY_TEXT)
+    print(f"[entry: {len(ENTRY_TEXT)} characters]", file=sys.stderr)
 
 
 if __name__ == "__main__":
